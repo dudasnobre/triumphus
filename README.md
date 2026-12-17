@@ -111,10 +111,13 @@ O sistema reúne em um só lugar organizadores, equipes, atletas e torcedores, p
 🔐 PERFIS DE ACESSO
 
 <table>
+<thead>
 <tr>
 <th align="center">👑 ADMINISTRADOR</th>
 <th align="center">❤️ TORCEDOR</th>
 </tr>
+</thead>
+<tbody>
 <tr>
 <td valign="top">
 <ul>
@@ -134,6 +137,7 @@ O sistema reúne em um só lugar organizadores, equipes, atletas e torcedores, p
 </ul>
 </td>
 </tr>
+</tbody>
 </table>
 
 👩‍💻 INTEGRANTES
@@ -162,17 +166,28 @@ O sistema reúne em um só lugar organizadores, equipes, atletas e torcedores, p
 </table>
 
 💻 TECNOLOGIAS UTILIZADAS
-Tecnologia	Utilização
-PHP 8.4+	Linguagem do back-end
-Laravel 13	Framework (rotas, Eloquent, autenticação e testes)
-Laravel Breeze	Login, cadastro e recuperação de senha
-SQLite	Banco de dados (database/database.sqlite)
-Blade	Templates das páginas
-Tailwind CSS 3	Estilização
-Vite 8	Compilação dos assets
-Alpine.js	Interatividade (menu móvel e avisos)
-qrcode (npm)	Geração dos QR Codes
-PHPUnit	Testes automatizados
+
+<table>
+<thead>
+<tr>
+<th align="left">Tecnologia</th>
+<th align="left">Utilização</th>
+</tr>
+</thead>
+<tbody>
+<tr><td><strong>PHP 8.4+</strong></td><td>Linguagem do back-end</td></tr>
+<tr><td><strong>Laravel 13</strong></td><td>Framework (rotas, Eloquent, autenticação e testes)</td></tr>
+<tr><td><strong>Laravel Breeze</strong></td><td>Login, cadastro e recuperação de senha</td></tr>
+<tr><td><strong>SQLite</strong></td><td>Banco de dados (<code>database/database.sqlite</code>)</td></tr>
+<tr><td><strong>Blade</strong></td><td>Templates das páginas</td></tr>
+<tr><td><strong>Tailwind CSS 3</strong></td><td>Estilização</td></tr>
+<tr><td><strong>Vite 8</strong></td><td>Compilação dos assets</td></tr>
+<tr><td><strong>Alpine.js</strong></td><td>Interatividade (menu móvel e avisos)</td></tr>
+<tr><td><strong>qrcode (npm)</strong></td><td>Geração dos QR Codes</td></tr>
+<tr><td><strong>PHPUnit</strong></td><td>Testes automatizados</td></tr>
+</tbody>
+</table>
+
 ⚙️ PRÉ-REQUISITOS
 
 Antes de executar o projeto, instale as seguintes ferramentas:
@@ -182,20 +197,29 @@ PHP 8.4 ou superior
 Composer 2
 Node.js 20 ou superior
 npm
-Extensões necessárias do PHP
+🔧 Extensões necessárias do PHP
 
 O PHP precisa ter as seguintes extensões instaladas:
 
-mbstring
-xml
-curl
-sqlite3
-pdo_sqlite
-fileinfo
-openssl
-tokenizer
-ctype
-Conferir as versões instaladas
+<table>
+<tr>
+<td><code>mbstring</code></td>
+<td><code>xml</code></td>
+<td><code>curl</code></td>
+</tr>
+<tr>
+<td><code>sqlite3</code></td>
+<td><code>pdo_sqlite</code></td>
+<td><code>fileinfo</code></td>
+</tr>
+<tr>
+<td><code>openssl</code></td>
+<td><code>tokenizer</code></td>
+<td><code>ctype</code></td>
+</tr>
+</table>
+
+📋 Conferir as versões instaladas
 
 Execute os comandos no terminal:
 
@@ -324,18 +348,38 @@ As contas abaixo são criadas pelo comando:
 bash
 php artisan migrate:fresh --seed
 
-Credenciais
-Perfil	E-mail	Senha
-Administrador	admin@triumphus.com	Triumphus@2026
-Torcedor (somente consulta)	torcedor@triumphus.com	Torcedor@2026
-Endereços de acesso
+👥 Credenciais
+
+<table>
+<thead>
+<tr>
+<th>Perfil</th>
+<th>E-mail</th>
+<th>Senha</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Administrador</strong></td>
+<td><code>admin@triumphus.com</code></td>
+<td><code>Triumphus@2026</code></td>
+</tr>
+<tr>
+<td><strong>Torcedor (somente consulta)</strong></td>
+<td><code>torcedor@triumphus.com</code></td>
+<td><code>Torcedor@2026</code></td>
+</tr>
+</tbody>
+</table>
+
+🌐 Endereços de acesso
 Perfil	Rota
 Administrador	/admin
 Torcedor	/minha-conta
 
 Quem se cadastra pelo site entra sempre como torcedor.
 
-Promover uma conta a administrador
+👑 Promover uma conta a administrador
 
 Para promover um usuário a administrador, execute:
 
@@ -351,11 +395,34 @@ bash
 php artisan test
 
 🛠️ COMANDOS ÚTEIS
-Comando	O que faz
-php artisan migrate:fresh --seed	Recria o banco com os dados de exemplo (apaga os dados atuais).
-php artisan triumphus:make-admin email	Promove um usuário a administrador (--revoke volta a torcedor).
-php artisan triumphus:limpar-orfaos	Remove partidas sem campeonato ou sem equipes.
-php artisan optimize:clear	Limpa os caches da aplicação.
+
+<table>
+<thead>
+<tr>
+<th align="left">Comando</th>
+<th align="left">O que faz</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>php artisan migrate:fresh --seed</code></td>
+<td>Recria o banco com os dados de exemplo (apaga os dados atuais).</td>
+</tr>
+<tr>
+<td><code>php artisan triumphus:make-admin email</code></td>
+<td>Promove um usuário a administrador (<code>--revoke</code> volta a torcedor).</td>
+</tr>
+<tr>
+<td><code>php artisan triumphus:limpar-orfaos</code></td>
+<td>Remove partidas sem campeonato ou sem equipes.</td>
+</tr>
+<tr>
+<td><code>php artisan optimize:clear</code></td>
+<td>Limpa os caches da aplicação.</td>
+</tr>
+</tbody>
+</table>
+
 ❗ PROBLEMAS COMUNS
 1. Erro: "Please provide a valid cache path"
 
