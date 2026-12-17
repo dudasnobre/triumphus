@@ -3,111 +3,88 @@
 <h3 align="center">A paixão pelo esporte, em movimento.</h3>
 
 <p align="center">
-<strong>Uma plataforma completa para organizar, gerenciar e acompanhar campeonatos de futsal e vôlei.</strong>
+Plataforma web de gerenciamento e divulgação de campeonatos de futsal e vôlei.
 </p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/PHP-8.4%2B-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-<img src="https://img.shields.io/badge/Laravel-13-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
-<img src="https://img.shields.io/badge/SQLite-Database-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
-<img src="https://img.shields.io/badge/Status-Em%20desenvolvimento-gold?style=for-the-badge" />
+<img src="https://img.shields.io/badge/PHP-8.4+-777BB4?style=flat-square&logo=php&logoColor=white">
+<img src="https://img.shields.io/badge/Laravel-13-FF2D20?style=flat-square&logo=laravel&logoColor=white">
+<img src="https://img.shields.io/badge/SQLite-Database-003B57?style=flat-square&logo=sqlite&logoColor=white">
+<img src="https://img.shields.io/badge/Tailwind_CSS-3-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white">
 </p>
 
-⚽ Sobre o Projeto
+📌 Índice
+Sobre o projeto
+Funcionalidades
+Integrantes
+Tecnologias
+Pré-requisitos
+Instalação
+Acessos de teste
+Testes
+Comandos úteis
+Problemas comuns
+🎯 Sobre o projeto
 
-Triumphus é uma plataforma web desenvolvida para gerenciar, organizar e divulgar campeonatos esportivos de futsal e vôlei, nas categorias masculinas e femininas.
+O Triumphus é uma plataforma web desenvolvida para gerenciar, organizar e divulgar campeonatos esportivos de futsal e vôlei, nas categorias masculinas e femininas.
 
-O sistema reúne em um só lugar organizadores, equipes, atletas e torcedores, proporcionando uma experiência completa de acompanhamento esportivo.
+O sistema reúne organizadores, equipes, atletas e torcedores em um único ambiente, facilitando o gerenciamento das competições e o acompanhamento dos resultados.
 
-🏅 Os dados esportivos são provenientes dos cadastros reais realizados pelo administrador. O sistema não inventa resultados, atletas ou conquistas.
-🚀 Principais Funcionalidades
-
-<table>
-<tr>
-<td width="50%">
-
+Nosso compromisso: todos os dados esportivos são provenientes de cadastros reais realizados pelo administrador. O sistema não inventa resultados, atletas ou conquistas.
+⚽ Funcionalidades
 🏆 Campeonatos
-Cadastro e edição.
-Publicação de campeonatos.
+Cadastro, edição e publicação.
 Classificação automática.
-Regras de pontuação e desempate.
-🛡️ Times
-Cadastro de equipes próprias.
-Nome, esporte e gênero.
-Cores, técnicos e escudos.
+Regras de pontuação e desempate de futsal e vôlei.
+🛡️ Equipes
+Cadastro de times próprios.
+Nome, modalidade, gênero e cores.
+Cadastro de técnicos e escudos.
 👤 Jogadores
 Cards personalizados.
-Nome, apelido e número.
-Posição, função e situação.
-Estatísticas reais de desempenho.
-⚽ Jogos
+Nome, apelido, número e posição.
+Função, situação e fotografia.
+Estatísticas reais de gols, assistências, cartões e votos.
+🏟️ Jogos
 Futsal masculino.
 Futsal feminino.
 Vôlei masculino.
 Vôlei feminino.
-
-</td>
-<td width="50%">
-
-🔴 Ao vivo
-Placar em tempo real.
+🔴 Mesa de controle ao vivo
+Atualização do placar em tempo real.
 Controle de períodos.
-Registro de gols e assistências.
-Registro de cartões.
-Atualização automática em /ao-vivo.
+Registro de gols, assistências e cartões.
+Acompanhamento público pela página /ao-vivo.
 🥇 Premiações
 Artilheiro.
 Rei das assistências.
 Craque da torcida.
-❤️ Interação
+❤️ Interação com torcedores
 Votação de craque da partida.
 Um voto por usuário por jogo.
 Seguir times favoritos.
-Painel personalizado.
-📸 Outros recursos
-Busca geral.
-QR Code por partida.
-Galeria de fotos.
+Painel personalizado com os jogos dos times seguidos.
+📸 Recursos adicionais
+Busca geral por times, jogadores e campeonatos.
+QR Code individual por partida.
+Galeria de fotos por campeonato.
 Chaveamento eliminatório.
-
-</td>
-</tr>
-</table>
-
 🔐 Perfis de acesso
 Administrador	Torcedor
 Gerencia campeonatos	Consulta campeonatos
-Cadastra equipes	Segue times favoritos
+Cadastra equipes	Segue equipes
 Cadastra jogadores	Vota no craque
 Gerencia partidas	Acompanha jogos
 Gerencia usuários	Consulta estatísticas
 👩‍💻 Integrantes
 
-<p align="center">
-<strong>Dupla responsável pelo desenvolvimento do Triumphus</strong>
-</p>
+Dupla responsável pelo desenvolvimento do Triumphus.
 
-<table align="center">
-<thead>
-<tr>
-<th align="center">Integrante</th>
-<th align="center">Número</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Maria Eduarda Santos Nobre</td>
-<td align="center">33</td>
-</tr>
-<tr>
-<td>Ana Giulia de Brito Brasil</td>
-<td align="center">2</td>
-</tr>
-</tbody>
-</table>
-
-💻 Tecnologias Utilizadas
-Tecnologia	Aplicação
+Nome completo	Número
+Maria Eduarda Santos Nobre	33
+Ana Giulia de Brito Brasil	2
+💻 Tecnologias utilizadas
+Tecnologia	Utilização
 PHP 8.4+	Linguagem do back-end
 Laravel 13	Framework principal
 Laravel Breeze	Autenticação
@@ -116,7 +93,7 @@ Blade	Templates das páginas
 Tailwind CSS 3	Estilização
 Vite 8	Compilação dos assets
 Alpine.js	Interatividade
-qrcode (npm)	Geração de QR Codes
+qrcode (npm)	Geração dos QR Codes
 PHPUnit	Testes automatizados
 ⚙️ Pré-requisitos
 
@@ -127,13 +104,11 @@ PHP 8.4 ou superior.
 Composer 2.
 Node.js 20 ou superior.
 npm.
-
-Extensões necessárias do PHP:
+Extensões necessárias do PHP
 
 mbstring, xml, curl, sqlite3, pdo_sqlite, fileinfo, openssl, tokenizer e ctype.
 
-Confira as versões:
-
+Conferir versões
 bash
 php -v
 composer -V
@@ -141,7 +116,7 @@ node -v
 npm -v
 
 ⚠️ O Laravel 13 não funciona com PHP 8.3 ou inferior.
-📥 Instalação e execução
+🚀 Instalação
 1. Clonar o repositório
 bash
 git clone <URL-DO-REPOSITORIO>
@@ -163,16 +138,16 @@ bash
 cp .env.example .env
 
 
-Gere a chave da aplicação:
-
-bash
-php artisan key:generate
-
-
 No Windows PowerShell:
 
 powershell
 copy .env.example .env
+
+
+Gere a chave da aplicação:
+
+bash
+php artisan key:generate
 
 
 Configure o arquivo .env:
@@ -183,9 +158,7 @@ APP_LOCALE=pt_BR
 APP_URL=http://localhost:8000
 DB_CONNECTION=sqlite
 
-
-Configuração opcional do administrador:
-
+Configuração opcional do administrador
 env
 ADMIN_NAME="Administrador Triumphus"
 ADMIN_EMAIL=admin@triumphus.com
@@ -215,26 +188,26 @@ Execute as migrations e os dados de exemplo:
 bash
 php artisan migrate:fresh --seed
 
-5. Preparar imagens e arquivos
+5. Preparar imagens e assets
 bash
 php artisan storage:link
 npm run build
 
-6. Iniciar o sistema
+6. Iniciar a aplicação
 bash
 php artisan serve
 
 
-Acesse no navegador:
+Acesse:
 
-🌐 http://localhost:8000
+http://localhost:8000
 
 Para desenvolvimento com atualização automática:
 
 bash
 npm run dev
 
-🔑 Acessos de demonstração
+🔑 Acessos de teste
 
 As contas abaixo são criadas pelo comando php artisan migrate:fresh --seed.
 
@@ -242,29 +215,28 @@ Perfil	E-mail	Senha
 Administrador	admin@triumphus.com	Triumphus@2026
 Torcedor	torcedor@triumphus.com	Torcedor@2026
 
-Páginas de acesso:
+Endereços de acesso:
 
 Administrador: /admin
 Torcedor: /minha-conta
 
 Quem se cadastra pelo site recebe automaticamente o perfil de torcedor.
 
-Para promover um usuário a administrador:
-
+Promover um usuário a administrador
 bash
 php artisan triumphus:make-admin email@exemplo.com
 
-🔒 Importante: altere as senhas padrão antes de publicar o sistema.
-🧪 Testes automatizados
+🔒 Altere as senhas padrão antes de publicar o sistema.
+🧪 Testes
 
-Para executar os testes:
+Para executar os testes automatizados:
 
 bash
 php artisan test
 
 🛠️ Comandos úteis
 Comando	Descrição
-php artisan migrate:fresh --seed	Recria o banco e os dados de exemplo.
+php artisan migrate:fresh --seed	Recria o banco com os dados de exemplo.
 php artisan triumphus:make-admin email	Promove um usuário a administrador.
 php artisan triumphus:make-admin email --revoke	Retorna o usuário ao perfil de torcedor.
 php artisan triumphus:limpar-orfaos	Remove partidas sem campeonato ou equipes.
@@ -323,5 +295,5 @@ Atualize o PHP para a versão 8.4 ou superior.
 <br>
 <em>A paixão pelo esporte, em movimento.</em>
 <br><br>
-Desenvolvido por <strong>Maria Eduarda Santos Nobre</strong> e <strong>Ana Giulia de Brito Brasil</strong>.
+Desenvolvido por Maria Eduarda Santos Nobre e Ana Giulia de Brito Brasil.
 </p>
