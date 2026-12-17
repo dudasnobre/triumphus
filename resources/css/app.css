@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root { color-scheme: dark; }
+    html { scroll-behavior: smooth; }
+    body { font-family: Figtree, ui-sans-serif, system-ui, sans-serif; }
+}
+
+@layer components {
+    .surface-card {
+        @apply rounded-2xl border border-[#4a2620] bg-[#2c0703] shadow-2xl shadow-black/10;
+    }
+    .lime-button {
+        @apply inline-flex items-center justify-center rounded-full bg-[#890620] px-5 py-3 text-sm font-extrabold uppercase tracking-wide text-white transition hover:bg-[#a80a28] focus:outline-none focus:ring-2 focus:ring-[#f2536d]/50;
+    }
+    .dark-button {
+        @apply inline-flex items-center justify-center rounded-full border border-[#5c3a33] px-5 py-3 text-sm font-bold text-[#ffffff] transition hover:border-[#f2536d] hover:text-[#f2536d] focus:outline-none focus:ring-2 focus:ring-[#f2536d]/30;
+    }
+}
+
+/* Faixa de texto rolando e rolagem horizontal dos cards */
+@keyframes triumphus-marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+.marquee-track { display: flex; width: max-content; animation: triumphus-marquee 38s linear infinite; }
+.marquee:hover .marquee-track { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) { .marquee-track { animation: none; } }
+.snap-row { scroll-snap-type: x mandatory; scrollbar-width: none; }
+.snap-row::-webkit-scrollbar { display: none; }
+.snap-row > * { scroll-snap-align: start; }
+.link-arrow { @apply inline-flex items-center gap-2 border-b-2 border-[#f2536d] pb-1 text-sm font-black uppercase tracking-widest text-white transition hover:gap-4 hover:text-[#f2536d]; }
